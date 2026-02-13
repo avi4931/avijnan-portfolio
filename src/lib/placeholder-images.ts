@@ -1,10 +1,4 @@
-import data from './placeholder-images.json';
+import { PlaceHolderImages as appImages, type ImagePlaceholder as appType } from '@/app/lib/placeholder-images';
 
-export type ImagePlaceholder = {
-  id: string;
-  description: string;
-  imageUrl: string;
-  imageHint: string;
-};
-
-export const PlaceHolderImages: ImagePlaceholder[] = data.placeholderImages;
+export type ImagePlaceholder = appType;
+export const PlaceHolderImages = appImages;
