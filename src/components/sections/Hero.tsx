@@ -4,7 +4,8 @@ import { PlaceHolderImages } from '@/app/lib/placeholder-images';
 import { Github, Linkedin, Mail, ChevronRight } from 'lucide-react';
 
 const Hero = () => {
-  const profileImg = PlaceHolderImages.find(img => img.id === 'profile-pic');
+  // Safe access to PlaceHolderImages to prevent TypeError if the import is undefined during initialization
+  const profileImg = (PlaceHolderImages || []).find(img => img.id === 'profile-pic');
 
   return (
     <section className="relative min-h-screen flex items-center pt-20 px-6">
@@ -15,7 +16,7 @@ const Hero = () => {
               I&apos;m <span className="text-glow">Avijnan Bardhan</span>
             </h1>
             <p className="text-xl md:text-2xl text-muted-foreground max-w-lg leading-relaxed">
-              PGDM (FinTech) student with 3 years of experience in Salesforce CRM development, Veeva CRM implementation, and data-driven process automation. Transitioning into FinTech with a focus on digital finance and financial systems.
+              PGDM (FinTech) student with 3 years of experience in Salesforce CRM development, Veeva CRM implementation, and data-driven process automation.
             </p>
           </div>
 

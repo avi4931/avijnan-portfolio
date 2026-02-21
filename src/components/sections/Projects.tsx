@@ -5,27 +5,30 @@ import { PlaceHolderImages } from '@/app/lib/placeholder-images';
 import { ExternalLink, Github } from 'lucide-react';
 
 const Projects = () => {
+  // Safe fallback for PlaceHolderImages to prevent TypeError if the import is undefined during initialization
+  const images = PlaceHolderImages || [];
+
   const projects = [
     {
       id: 'project-1',
       title: 'NexTrade Dashboard',
       description: 'A comprehensive analytics platform for real-time market trading data.',
       tags: ['React', 'D3.js', 'Socket.io'],
-      image: PlaceHolderImages.find(img => img.id === 'project-1'),
+      image: images.find(img => img.id === 'project-1'),
     },
     {
       id: 'project-2',
       title: 'Aura Social App',
       description: 'A privacy-first social media application built with end-to-end encryption.',
       tags: ['React Native', 'Firebase', 'WebRTC'],
-      image: PlaceHolderImages.find(img => img.id === 'project-2'),
+      image: images.find(img => img.id === 'project-2'),
     },
     {
       id: 'project-3',
       title: 'Visionary UI',
       description: 'Open-source design system and component library for modern web apps.',
       tags: ['TypeScript', 'Storybook', 'Vite'],
-      image: PlaceHolderImages.find(img => img.id === 'project-3'),
+      image: images.find(img => img.id === 'project-3'),
     },
   ];
 
@@ -44,12 +47,12 @@ const Projects = () => {
             <Card key={project.id} className="group overflow-hidden bg-card/40 border-white/5 hover:border-accent/50 transition-all duration-300 flex flex-col h-full">
               <div className="relative aspect-video overflow-hidden">
                 <Image
-                  src={project.image?.imageUrl || ''}
+                  src={project.image?.imageUrl || 'https://picsum.photos/seed/project/800/600'}
                   alt={project.title}
                   width={800}
                   height={600}
                   className="object-cover transition-transform duration-500 group-hover:scale-105"
-                  data-ai-hint={project.image?.imageHint}
+                  data-ai-hint={project.image?.imageHint || "dashboard ui"}
                 />
                 <div className="absolute inset-0 bg-primary/40 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center gap-4">
                   <Button size="icon" variant="secondary" className="rounded-full">
