@@ -18,10 +18,11 @@ const About = () => {
             </h2>
             <div className="space-y-4 text-muted-foreground text-lg leading-relaxed">
               <p>
-                My journey in tech began 5 years ago when I first encountered the magic of building something out of nothing but code. Today, I specialize in creating scalable web applications and intuitive interfaces.
+              I am a results-driven CRM professional with hands-on experience in Salesforce CRM and Veeva development. I specialize in designing, customizing, and deploying scalable CRM solutions that align technology with business goals. My expertise includes Apex development, Lightning components, workflow automation, data modeling, system integrations, and performance optimization.
+              In my role, I have translated complex business requirements into practical technical solutions, ensuring seamless implementation and strong user adoption. I have worked extensively on configuring and enhancing Veeva CRM solutions, supporting structured workflows and compliance-driven processes. My approach focuses on building efficient, reliable systems that improve sales operations, customer engagement, and overall productivity.
               </p>
               <p>
-                I believe that every line of code should contribute to a meaningful user experience. My process involves deep collaboration, architectural precision, and a relentless pursuit of excellence.
+              I value structured problem-solving, system resilience, and continuous improvement. By combining technical depth with business understanding, I strive to deliver CRM solutions that are not only technically sound but also strategically impactful and scalable for long-term growth.
               </p>
             </div>
           </div>

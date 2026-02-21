@@ -19,9 +19,9 @@ const Contact = () => {
             </div>
 
             <div className="space-y-6">
-              <ContactInfoItem icon={<Mail className="h-5 w-5" />} label="Email" value="hello@alexrivera.dev" />
-              <ContactInfoItem icon={<MapPin className="h-5 w-5" />} label="Location" value="San Francisco, CA" />
-              <ContactInfoItem icon={<Phone className="h-5 w-5" />} label="Phone" value="+1 (555) 000-0000" />
+              <ContactInfoItem icon={<Mail className="h-5 w-5" />} label="Email" value="ricavjason@gmail.com" />
+              <ContactInfoItem icon={<MapPin className="h-5 w-5" />} label="Location" value="Bengaluru, Karnataka" />
+              <ContactInfoItem icon={<Phone className="h-5 w-5" />} label="Phone" value="+91 8240219711" />
             </div>
 
             <div className="space-y-4">
@@ -38,11 +38,11 @@ const Contact = () => {
             <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
               <div className="space-y-2">
                 <label className="text-sm font-medium">Name</label>
-                <Input placeholder="John Doe" className="bg-white/5 border-white/10" />
+                <Input placeholder="Avijnan Bardhan" className="bg-white/5 border-white/10" />
               </div>
               <div className="space-y-2">
                 <label className="text-sm font-medium">Email</label>
-                <Input placeholder="john@example.com" className="bg-white/5 border-white/10" />
+                <Input placeholder="ricavjason@gmail.com" className="bg-white/5 border-white/10" />
               </div>
             </div>
             <div className="space-y-2">

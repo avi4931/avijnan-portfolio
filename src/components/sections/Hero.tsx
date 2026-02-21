@@ -1,7 +1,7 @@
 import Image from 'next/image';
 import { Button } from '@/components/ui/button';
 import { PlaceHolderImages } from '@/app/lib/placeholder-images';
-import { Github, Linkedin, Mail, ChevronRight } from 'lucide-react';
+import { Github, Linkedin, Mail, ChevronRight, FileText } from 'lucide-react';
 
 const Hero = () => {
   const profileImg = PlaceHolderImages.find(img => img.id === 'profile-pic');
@@ -11,21 +11,27 @@ const Hero = () => {
       <div className="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
         <div className="space-y-8 animate-fade-in">
           <div className="space-y-4">
-            <h4 className="text-accent font-headline font-semibold tracking-widest uppercase">
-              Hello World
-            </h4>
             <h1 className="text-5xl md:text-7xl font-headline font-bold leading-tight">
-              I&apos;m <span className="text-glow">Alex Rivera</span>
+              I&apos;m <span className="text-glow">Avijnan Bardhan</span>
             </h1>
             <p className="text-xl md:text-2xl text-muted-foreground max-w-lg leading-relaxed">
-              Full-Stack Developer & UI/UX enthusiast crafting modern digital solutions with a focus on clean code and user experience.
+              PGDM (FinTech) student with 3 years of experience in Salesforce CRM development, Veeva CRM implementation, and data-driven process automation. Transitioning into FinTech with a focus on digital finance and financial systems.
             </p>
           </div>
 
-          <div className="flex flex-wrap gap-4">
-            <Button size="lg" className="bg-primary hover:bg-primary/90 text-white px-8 h-12 rounded-full">
-              Explore Projects <ChevronRight className="ml-2 h-4 w-4" />
+          <div className="flex flex-wrap gap-4 items-center">
+            <Button asChild size="lg" className="bg-primary hover:bg-primary/90 text-white px-8 h-12 rounded-full">
+              <a href="#projects">
+                Explore Projects <ChevronRight className="ml-2 h-4 w-4" />
+              </a>
             </Button>
+            
+            <Button asChild variant="outline" size="lg" className="border-accent text-accent hover:bg-accent hover:text-white px-8 h-12 rounded-full">
+              <a href="/resume.pdf" target="_blank" rel="noopener noreferrer">
+                <FileText className="mr-2 h-4 w-4" /> Download CV
+              </a>
+            </Button>
+
             <div className="flex items-center gap-4 px-2">
               <a href="#" className="p-2 text-muted-foreground hover:text-accent transition-colors">
                 <Github className="h-6 w-6" />
@@ -47,7 +53,7 @@ const Hero = () => {
             <div className="w-full h-full rounded-3xl overflow-hidden border-4 border-white/5">
               <Image
                 src={profileImg?.imageUrl || ''}
-                alt="Alex Rivera"
+                alt="Avijnan Bardhan"
                 width={600}
                 height={600}
                 className="object-cover w-full h-full grayscale hover:grayscale-0 transition-all duration-500"
