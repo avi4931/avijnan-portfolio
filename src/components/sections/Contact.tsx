@@ -28,7 +28,7 @@ const Contact = () => {
               <h4 className="text-sm font-semibold uppercase tracking-widest text-muted-foreground">Follow Me</h4>
               <div className="flex gap-4">
                 <SocialIcon href="https://github.com/avi4931" icon={<Github />} />
-                <SocialIcon href="#" icon={<Linkedin />} />
+                <SocialIcon href="https://www.linkedin.com/in/avijnanbardhan/" icon={<Linkedin />} />
                 <SocialIcon href="#" icon={<Twitter />} />
               </div>
             </div>
