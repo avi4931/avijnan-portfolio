@@ -1,11 +1,10 @@
 import { Badge } from '@/components/ui/badge';
-import { Card, CardContent } from '@/components/ui/card';
 
 const About = () => {
   const skills = [
-    'React.js', 'Next.js', 'TypeScript', 'Tailwind CSS',
-    'Node.js', 'PostgreSQL', 'Figma', 'GraphQL',
-    'Three.js', 'System Design', 'Cloud Computing'
+    'Salesforce CRM', 'Veeva CRM', 'Apex', 'LWC',
+    'FinTech', 'Data Analytics', 'Process Automation',
+    'TypeScript', 'React.js', 'Next.js', 'SQL'
   ];
 
   return (
@@ -14,15 +13,14 @@ const About = () => {
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-16">
           <div className="lg:col-span-5 space-y-6">
             <h2 className="text-3xl md:text-4xl font-headline font-bold">
-              Driven by <span className="text-accent">Curiosity</span> & Innovation
+              Driven by <span className="text-accent">Innovation</span> & Strategy
             </h2>
             <div className="space-y-4 text-muted-foreground text-lg leading-relaxed">
               <p>
-              I am a results-driven CRM professional with hands-on experience in Salesforce CRM and Veeva development. I specialize in designing, customizing, and deploying scalable CRM solutions that align technology with business goals. My expertise includes Apex development, Lightning components, workflow automation, data modeling, system integrations, and performance optimization.
-              In my role, I have translated complex business requirements into practical technical solutions, ensuring seamless implementation and strong user adoption. I have worked extensively on configuring and enhancing Veeva CRM solutions, supporting structured workflows and compliance-driven processes. My approach focuses on building efficient, reliable systems that improve sales operations, customer engagement, and overall productivity.
+                I am a results-driven CRM professional with hands-on experience in Salesforce CRM and Veeva development. I specialize in designing, customizing, and deploying scalable CRM solutions that align technology with business goals.
               </p>
               <p>
-              I value structured problem-solving, system resilience, and continuous improvement. By combining technical depth with business understanding, I strive to deliver CRM solutions that are not only technically sound but also strategically impactful and scalable for long-term growth.
+                Currently pursuing PGDM in FinTech, I am focused on bridging the gap between advanced CRM systems and modern financial technologies. My approach focuses on building efficient, reliable systems that improve operations and strategic productivity.
               </p>
             </div>
           </div>
@@ -47,14 +45,14 @@ const About = () => {
               </h3>
               <div className="space-y-6">
                 <ExperienceItem
-                  role="Senior Full-Stack Developer"
-                  company="TechVanguard Solutions"
-                  period="2022 - Present"
+                  role="CRM Developer & Implementation Specialist"
+                  company="Professional Experience"
+                  period="3 Years"
                 />
                 <ExperienceItem
-                  role="Frontend Engineer"
-                  company="CreativePixel Agency"
-                  period="2020 - 2022"
+                  role="PGDM (FinTech)"
+                  company="Higher Education"
+                  period="Present"
                 />
               </div>
             </div>

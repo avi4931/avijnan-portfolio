@@ -27,13 +27,13 @@ const Hero = () => {
             </Button>
             
             <div className="flex items-center gap-4 px-2">
-              <a href="#" className="p-2 text-muted-foreground hover:text-accent transition-colors">
+              <a href="https://github.com" target="_blank" rel="noopener noreferrer" className="p-2 text-muted-foreground hover:text-accent transition-colors">
                 <Github className="h-6 w-6" />
               </a>
-              <a href="#" className="p-2 text-muted-foreground hover:text-accent transition-colors">
+              <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" className="p-2 text-muted-foreground hover:text-accent transition-colors">
                 <Linkedin className="h-6 w-6" />
               </a>
-              <a href="#" className="p-2 text-muted-foreground hover:text-accent transition-colors">
+              <a href="mailto:ricavjason@gmail.com" className="p-2 text-muted-foreground hover:text-accent transition-colors">
                 <Mail className="h-6 w-6" />
               </a>
             </div>

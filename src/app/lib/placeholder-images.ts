@@ -8,25 +8,25 @@ export type ImagePlaceholder = {
 export const PlaceHolderImages: ImagePlaceholder[] = [
   {
     "id": "profile-pic",
-    "description": "Professional headshot of a developer",
+    "description": "Professional headshot of Avijnan Bardhan",
     "imageUrl": "https://picsum.photos/seed/profolio-user/600/600",
     "imageHint": "professional developer"
   },
   {
     "id": "project-1",
-    "description": "E-commerce dashboard interface",
+    "description": "CRM Analytics Dashboard",
     "imageUrl": "https://picsum.photos/seed/project1/800/600",
     "imageHint": "dashboard ui"
   },
   {
     "id": "project-2",
-    "description": "AI-powered mobile application",
+    "description": "FinTech Mobile Interface",
     "imageUrl": "https://picsum.photos/seed/project2/800/600",
     "imageHint": "mobile app"
   },
   {
     "id": "project-3",
-    "description": "Creative data visualization platform",
+    "description": "Data Automation Tool",
     "imageUrl": "https://picsum.photos/seed/project3/800/600",
     "imageHint": "data visualization"
   }
