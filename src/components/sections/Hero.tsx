@@ -1,7 +1,7 @@
 import Image from 'next/image';
 import { Button } from '@/components/ui/button';
 import { PlaceHolderImages } from '@/app/lib/placeholder-images';
-import { Github, Linkedin, Mail, ChevronRight, FileText } from 'lucide-react';
+import { Github, Linkedin, Mail, ChevronRight } from 'lucide-react';
 
 const Hero = () => {
   const profileImg = PlaceHolderImages.find(img => img.id === 'profile-pic');
@@ -26,12 +26,6 @@ const Hero = () => {
               </a>
             </Button>
             
-            <Button asChild variant="outline" size="lg" className="border-accent text-accent hover:bg-accent hover:text-white px-8 h-12 rounded-full">
-              <a href="/resume.pdf" target="_blank" rel="noopener noreferrer">
-                <FileText className="mr-2 h-4 w-4" /> Download CV
-              </a>
-            </Button>
-
             <div className="flex items-center gap-4 px-2">
               <a href="#" className="p-2 text-muted-foreground hover:text-accent transition-colors">
                 <Github className="h-6 w-6" />
@@ -52,12 +46,12 @@ const Hero = () => {
             <div className="absolute inset-0 border-2 border-accent rounded-3xl -rotate-3 -z-10"></div>
             <div className="w-full h-full rounded-3xl overflow-hidden border-4 border-white/5">
               <Image
-                src={profileImg?.imageUrl || ''}
+                src={profileImg?.imageUrl || 'https://picsum.photos/seed/profolio-user/600/600'}
                 alt="Avijnan Bardhan"
                 width={600}
                 height={600}
                 className="object-cover w-full h-full grayscale hover:grayscale-0 transition-all duration-500"
-                data-ai-hint={profileImg?.imageHint}
+                data-ai-hint={profileImg?.imageHint || "professional developer"}
               />
             </div>
           </div>
