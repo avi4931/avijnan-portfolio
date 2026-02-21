@@ -26,7 +26,7 @@ const Navbar = () => {
             </Link>
           ))}
           <Button asChild variant="outline" className="border-accent text-accent hover:bg-accent hover:text-white transition-all">
-            <a href="/resume/resume.pdf" target="_blank" rel="noopener noreferrer">
+            <a href="/resume/Avijnan_Profile%20(1).pdf" target="_blank" rel="noopener noreferrer">
               Resume
             </a>
           </Button>

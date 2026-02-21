@@ -5,8 +5,8 @@ import { PlaceHolderImages } from '@/app/lib/placeholder-images';
 import { ExternalLink, Github } from 'lucide-react';
 
 const Projects = () => {
-  // Safe fallback for PlaceHolderImages to prevent TypeError if the import is undefined during initialization
-  const images = PlaceHolderImages || [];
+  // Defensive check for PlaceHolderImages array
+  const images = Array.isArray(PlaceHolderImages) ? PlaceHolderImages : [];
 
   const projects = [
     {

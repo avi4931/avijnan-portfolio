@@ -4,8 +4,9 @@ import { PlaceHolderImages } from '@/app/lib/placeholder-images';
 import { Github, Linkedin, Mail, ChevronRight } from 'lucide-react';
 
 const Hero = () => {
-  // Safe access to PlaceHolderImages to prevent TypeError if the import is undefined during initialization
-  const profileImg = (PlaceHolderImages || []).find(img => img.id === 'profile-pic');
+  // Defensive check for PlaceHolderImages to handle potential hydration or import issues
+  const imagesArray = Array.isArray(PlaceHolderImages) ? PlaceHolderImages : [];
+  const profileImg = imagesArray.find(img => img.id === 'profile-pic');
 
   return (
     <section className="relative min-h-screen flex items-center pt-20 px-6">
