@@ -27,7 +27,7 @@ const Contact = () => {
             <div className="space-y-4">
               <h4 className="text-sm font-semibold uppercase tracking-widest text-muted-foreground">Follow Me</h4>
               <div className="flex gap-4">
-                <SocialIcon href="#" icon={<Github />} />
+                <SocialIcon href="https://github.com/avi4931" icon={<Github />} />
                 <SocialIcon href="#" icon={<Linkedin />} />
                 <SocialIcon href="#" icon={<Twitter />} />
               </div>
@@ -76,7 +76,7 @@ const ContactInfoItem = ({ icon, label, value }: { icon: React.ReactNode; label:
 );
 
 const SocialIcon = ({ href, icon }: { href: string; icon: React.ReactNode }) => (
-  <a href={href} className="p-3 bg-white/5 hover:bg-accent hover:text-white rounded-full transition-all text-muted-foreground">
+  <a href={href} target="_blank" rel="noopener noreferrer" className="p-3 bg-white/5 hover:bg-accent hover:text-white rounded-full transition-all text-muted-foreground">
     {icon}
   </a>
 );
