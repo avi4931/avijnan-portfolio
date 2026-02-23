@@ -1,3 +1,4 @@
+
 export type ImagePlaceholder = {
   id: string;
   description: string;
@@ -29,5 +30,11 @@ export const PlaceHolderImages: ImagePlaceholder[] = [
     "description": "Data Automation Tool",
     "imageUrl": "https://picsum.photos/seed/project3/800/600",
     "imageHint": "data visualization"
+  },
+  {
+    "id": "contact-illustration",
+    "description": "Professional contact illustration",
+    "imageUrl": "https://picsum.photos/seed/contact/800/800",
+    "imageHint": "business communication"
   }
 ];
