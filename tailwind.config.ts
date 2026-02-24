@@ -84,6 +84,12 @@ export default {
           '90%': { opacity: '0.6' },
           '100%': { transform: 'translateY(110vh) rotate(360deg)', opacity: '0' },
         },
+        'rocket-launch': {
+          '0%': { transform: 'translateY(100%) rotate(0deg)', opacity: '0' },
+          '10%': { opacity: '0.5' },
+          '90%': { opacity: '0.5' },
+          '100%': { transform: 'translateY(-120vh) rotate(0deg)', opacity: '0' },
+        },
       },
       animation: {
         'accordion-down': 'accordion-down 0.2s ease-out',
@@ -91,6 +97,7 @@ export default {
         'fade-in': 'fade-in 0.5s ease-out forwards',
         'float': 'float 4s ease-in-out infinite',
         'fall': 'fall 10s linear infinite',
+        'rocket': 'rocket-launch 12s linear infinite',
       },
     },
   },

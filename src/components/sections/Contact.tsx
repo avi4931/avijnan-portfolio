@@ -1,13 +1,28 @@
-
-import { Mail, MapPin, Phone, Github, Linkedin, Twitter } from 'lucide-react';
+import { Mail, MapPin, Phone, Github, Linkedin, Twitter, Rocket } from 'lucide-react';
 import Image from 'next/image';
 
 const Contact = () => {
   return (
     <section id="contact" className="py-24 px-6 relative overflow-hidden bg-background border-t border-border/5">
+      {/* Spaceship Vector Animations */}
+      <div className="absolute inset-0 pointer-events-none z-0">
+        <div className="absolute left-[10%] bottom-[-10%] animate-rocket">
+          <Rocket className="h-8 w-8 text-accent opacity-30 rotate-[-45deg]" />
+        </div>
+        <div className="absolute left-[40%] bottom-[-10%] animate-rocket [animation-delay:4s] [animation-duration:15s]">
+          <Rocket className="h-12 w-12 text-primary opacity-20 rotate-[-45deg]" />
+        </div>
+        <div className="absolute left-[70%] bottom-[-10%] animate-rocket [animation-delay:7s] [animation-duration:10s]">
+          <Rocket className="h-10 w-10 text-accent opacity-40 rotate-[-45deg]" />
+        </div>
+        <div className="absolute left-[90%] bottom-[-10%] animate-rocket [animation-delay:2s] [animation-duration:18s]">
+          <Rocket className="h-6 w-6 text-primary opacity-30 rotate-[-45deg]" />
+        </div>
+      </div>
+
       <div className="absolute top-0 right-0 w-96 h-96 bg-primary/5 rounded-full blur-3xl -z-10 translate-x-1/2"></div>
       
-      <div className="max-w-7xl mx-auto">
+      <div className="max-w-7xl mx-auto relative z-10">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-16 items-center">
           {/* Left Column: Content & Info */}
           <div className="lg:col-span-7 space-y-12">
