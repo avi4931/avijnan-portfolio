@@ -13,21 +13,20 @@ export default function Home() {
       <Hero />
       <About />
       
-      {/* New Navigation Target Sections */}
-      <section id="academics" className="py-24 px-6 border-t border-border/5 bg-secondary/5">
-        <div className="max-w-7xl mx-auto">
-          <h2 className="text-3xl md:text-5xl font-headline font-bold mb-12">Academics</h2>
-          <div className="glass-morphism p-8 rounded-3xl">
-            <p className="text-muted-foreground text-lg">Details about academic background and PGDM in FinTech will be showcased here.</p>
-          </div>
-        </div>
-      </section>
-
       <section id="work-experience" className="py-24 px-6 border-t border-border/5">
         <div className="max-w-7xl mx-auto">
           <h2 className="text-3xl md:text-5xl font-headline font-bold mb-12">Work Experience</h2>
           <div className="glass-morphism p-8 rounded-3xl">
             <p className="text-muted-foreground text-lg">In-depth exploration of 3 years in Salesforce and Veeva CRM development.</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="academics" className="py-24 px-6 border-t border-border/5 bg-secondary/5">
+        <div className="max-w-7xl mx-auto">
+          <h2 className="text-3xl md:text-5xl font-headline font-bold mb-12">Academics</h2>
+          <div className="glass-morphism p-8 rounded-3xl">
+            <p className="text-muted-foreground text-lg">Details about academic background and PGDM in FinTech will be showcased here.</p>
           </div>
         </div>
       </section>

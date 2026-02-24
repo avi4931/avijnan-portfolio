@@ -19,8 +19,8 @@ const Navbar = () => {
   ];
 
   const extendedNavItems = [
-    { name: 'Academics', href: '#academics' },
     { name: 'Work Experience', href: '#work-experience' },
+    { name: 'Academics', href: '#academics' },
     { name: 'Certifications', href: '#certifications' },
     { name: 'Publications', href: '#publications' },
   ];
