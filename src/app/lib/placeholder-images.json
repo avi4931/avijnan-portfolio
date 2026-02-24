@@ -48,6 +48,12 @@
       "description": "Application of a Hesitant Fuzzy Programming Technique",
       "imageUrl": "https://picsum.photos/seed/fuzzy-logic/800/600",
       "imageHint": "abstract mathematics"
+    },
+    {
+      "id": "ship-vector",
+      "description": "Spaceship vector for animation",
+      "imageUrl": "/ship.jpg",
+      "imageHint": "spaceship ship"
     }
   ]
 }

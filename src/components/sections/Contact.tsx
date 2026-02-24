@@ -1,22 +1,47 @@
-import { Mail, MapPin, Phone, Github, Linkedin, Twitter, Rocket } from 'lucide-react';
+
+import { Mail, MapPin, Phone, Github, Linkedin, Twitter } from 'lucide-react';
 import Image from 'next/image';
 
 const Contact = () => {
   return (
     <section id="contact" className="py-24 px-6 relative overflow-hidden bg-background border-t border-border/5">
-      {/* Spaceship Vector Animations */}
+      {/* Spaceship Vector Animations using ship.jpg */}
       <div className="absolute inset-0 pointer-events-none z-0">
         <div className="absolute left-[10%] bottom-[-10%] animate-rocket">
-          <Rocket className="h-8 w-8 text-accent opacity-30 rotate-[-45deg]" />
+          <Image 
+            src="/ship.jpg" 
+            alt="Ship Animation" 
+            width={40} 
+            height={40} 
+            className="opacity-30"
+          />
         </div>
         <div className="absolute left-[40%] bottom-[-10%] animate-rocket [animation-delay:4s] [animation-duration:15s]">
-          <Rocket className="h-12 w-12 text-primary opacity-20 rotate-[-45deg]" />
+          <Image 
+            src="/ship.jpg" 
+            alt="Ship Animation" 
+            width={60} 
+            height={60} 
+            className="opacity-20"
+          />
         </div>
         <div className="absolute left-[70%] bottom-[-10%] animate-rocket [animation-delay:7s] [animation-duration:10s]">
-          <Rocket className="h-10 w-10 text-accent opacity-40 rotate-[-45deg]" />
+          <Image 
+            src="/ship.jpg" 
+            alt="Ship Animation" 
+            width={50} 
+            height={50} 
+            className="opacity-40"
+          />
         </div>
         <div className="absolute left-[90%] bottom-[-10%] animate-rocket [animation-delay:2s] [animation-duration:18s]">
-          <Rocket className="h-6 w-6 text-primary opacity-30 rotate-[-45deg]" />
+          <Image 
+            src="/ship.jpg" 
+            alt="Ship Animation" 
+            width={30} 
+            height={30} 
+            className="opacity-30"
+          />
         </div>
       </div>
 
@@ -60,10 +85,9 @@ const Contact = () => {
             </div>
           </div>
 
-          {/* Right Column: Visual (The marked section) */}
+          {/* Right Column: Visual */}
           <div className="lg:col-span-5 flex justify-center lg:justify-end">
             <div className="relative group w-full max-w-md lg:max-w-full">
-              {/* Decorative background glow */}
               <div className="absolute inset-0 bg-accent/20 blur-3xl rounded-full scale-75 group-hover:scale-100 transition-transform duration-700"></div>
               
               <div className="relative aspect-square rounded-3xl overflow-hidden glass-morphism p-3 shadow-2xl border-white/10">
