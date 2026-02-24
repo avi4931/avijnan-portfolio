@@ -30,6 +30,12 @@
       "description": "Professional contact illustration",
       "imageUrl": "https://picsum.photos/seed/contact/800/800",
       "imageHint": "business communication"
+    },
+    {
+      "id": "notebook-mockup",
+      "description": "Notebook mockup for contact information",
+      "imageUrl": "https://picsum.photos/seed/notebook/1200/800",
+      "imageHint": "notebook mockup"
     }
   ]
 }
