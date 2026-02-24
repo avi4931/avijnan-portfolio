@@ -1,5 +1,5 @@
 import { Badge } from '@/components/ui/badge';
-import { Plus, Minus, X, Percent } from 'lucide-react';
+import { Plus, Minus, X, Percent, Divide, Equal, Infinity, DollarSign } from 'lucide-react';
 
 const About = () => {
   const skills = [
@@ -10,19 +10,31 @@ const About = () => {
 
   return (
     <section id="about" className="py-24 px-6 bg-black/5 dark:bg-black/20 relative overflow-hidden">
-      {/* Decorative Vector Animations */}
-      <div className="absolute inset-0 pointer-events-none opacity-40 dark:opacity-60">
-        <div className="absolute top-10 left-10 animate-float drop-shadow-[0_0_15px_rgba(0,188,212,0.4)]">
-          <Plus className="h-12 w-12 text-accent" />
+      {/* Decorative Vector Falling Animations */}
+      <div className="absolute inset-0 pointer-events-none">
+        <div className="absolute top-[-10%] left-[5%] animate-fall drop-shadow-[0_0_15px_rgba(0,188,212,0.6)]">
+          <Plus className="h-10 w-10 text-accent opacity-60" />
         </div>
-        <div className="absolute bottom-20 left-1/4 animate-float [animation-delay:1s] drop-shadow-[0_0_15px_rgba(63,81,181,0.4)]">
-          <Minus className="h-16 w-16 text-primary" />
+        <div className="absolute top-[-15%] left-[15%] animate-fall [animation-delay:2s] [animation-duration:12s] drop-shadow-[0_0_15px_rgba(63,81,181,0.6)]">
+          <Minus className="h-12 w-12 text-primary opacity-50" />
         </div>
-        <div className="absolute top-1/2 right-10 animate-float [animation-delay:2s] drop-shadow-[0_0_15px_rgba(0,188,212,0.4)]">
-          <X className="h-14 w-14 text-accent" />
+        <div className="absolute top-[-10%] left-[30%] animate-fall [animation-delay:4s] [animation-duration:15s] drop-shadow-[0_0_15px_rgba(0,188,212,0.6)]">
+          <X className="h-8 w-8 text-accent opacity-40" />
         </div>
-        <div className="absolute top-20 right-1/4 animate-float [animation-delay:1.5s] drop-shadow-[0_0_15px_rgba(63,81,181,0.4)]">
-          <Percent className="h-10 w-10 text-primary" />
+        <div className="absolute top-[-20%] left-[45%] animate-fall [animation-delay:1s] [animation-duration:11s] drop-shadow-[0_0_15px_rgba(63,81,181,0.6)]">
+          <Percent className="h-14 w-14 text-primary opacity-60" />
+        </div>
+        <div className="absolute top-[-10%] left-[60%] animate-fall [animation-delay:6s] [animation-duration:14s] drop-shadow-[0_0_15px_rgba(0,188,212,0.6)]">
+          <Divide className="h-10 w-10 text-accent opacity-50" />
+        </div>
+        <div className="absolute top-[-15%] left-[75%] animate-fall [animation-delay:3s] [animation-duration:13s] drop-shadow-[0_0_15px_rgba(63,81,181,0.6)]">
+          <Equal className="h-12 w-12 text-primary opacity-40" />
+        </div>
+        <div className="absolute top-[-10%] left-[85%] animate-fall [animation-delay:7s] [animation-duration:16s] drop-shadow-[0_0_15px_rgba(0,188,212,0.6)]">
+          <Infinity className="h-10 w-10 text-accent opacity-60" />
+        </div>
+        <div className="absolute top-[-5%] left-[92%] animate-fall [animation-delay:5s] [animation-duration:10s] drop-shadow-[0_0_15px_rgba(63,81,181,0.6)]">
+          <DollarSign className="h-12 w-12 text-primary opacity-50" />
         </div>
       </div>
 
