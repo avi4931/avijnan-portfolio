@@ -48,6 +48,21 @@ const Academics = () => {
         { label: 'Branch/Specialization', value: 'NA' },
         { label: 'Education Type', value: 'Full Time' },
       ],
+    },
+    {
+      degree: 'Class X',
+      shortDegree: 'Class X',
+      period: '2012 - 2013',
+      grades: [
+        { label: 'Percentage', value: '85.71%' }
+      ],
+      details: [
+        { label: 'Institution', value: 'CHITTARANJAN HIGH SCHOOL' },
+        { label: 'Board/University', value: 'West Bengal Board of Secondary Education (WBBSE)' },
+        { label: 'Program/Degree', value: '10th' },
+        { label: 'Branch/Specialization', value: 'NA' },
+        { label: 'Education Type', value: 'Full Time' },
+      ],
     }
   ];
 
