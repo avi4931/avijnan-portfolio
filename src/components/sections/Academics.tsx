@@ -33,6 +33,21 @@ const Academics = () => {
         { label: 'Branch/Specialization', value: 'Electrical Engineering' },
         { label: 'Education Type', value: 'Full Time' },
       ],
+    },
+    {
+      degree: 'Class XII',
+      shortDegree: 'Class XII',
+      period: '2014 - 2015',
+      grades: [
+        { label: 'Percentage', value: '85.4%' }
+      ],
+      details: [
+        { label: 'Institution', value: 'KENDRIYA VIDYALAYA CHITTARANJAN' },
+        { label: 'Board/University', value: 'CBSE' },
+        { label: 'Program/Degree', value: '12th' },
+        { label: 'Branch/Specialization', value: 'NA' },
+        { label: 'Education Type', value: 'Full Time' },
+      ],
     }
   ];
 
