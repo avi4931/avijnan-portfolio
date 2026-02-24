@@ -1,7 +1,5 @@
 
-import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
-import { Button } from '@/components/ui/button';
-import { GraduationCap, Download, FileText } from 'lucide-react';
+import { GraduationCap } from 'lucide-react';
 
 const Academics = () => {
   const academicDetails = [
@@ -48,7 +46,7 @@ const Academics = () => {
               </div>
             </div>
 
-            <div className="grid grid-cols-1 md:grid-cols-2 gap-y-6 gap-x-12 mb-12">
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-y-6 gap-x-12">
               {academicDetails.map((detail) => (
                 <div key={detail.label} className="flex flex-col gap-1 border-b border-border/10 pb-4">
                   <span className="text-xs font-bold uppercase tracking-widest text-muted-foreground">
@@ -59,26 +57,6 @@ const Academics = () => {
                   </span>
                 </div>
               ))}
-            </div>
-
-            <div className="space-y-4">
-              <h4 className="text-sm font-bold uppercase tracking-widest text-muted-foreground">Marksheet</h4>
-              <div className="flex items-center justify-between p-4 rounded-xl bg-white/5 border border-white/10 max-w-md group hover:bg-white/10 transition-colors">
-                <div className="flex items-center gap-4">
-                  <div className="p-2 bg-destructive/20 rounded-lg">
-                    <FileText className="h-6 w-6 text-destructive" />
-                  </div>
-                  <div className="flex flex-col">
-                    <span className="text-sm font-semibold">Degree CERT.pdf</span>
-                    <span className="text-[10px] text-muted-foreground">Academic Achievement</span>
-                  </div>
-                </div>
-                <Button variant="ghost" size="icon" className="hover:text-accent" asChild>
-                  <a href="/resume/Avijnan_Profile%20(1).pdf" download>
-                    <Download className="h-5 w-5" />
-                  </a>
-                </Button>
-              </div>
             </div>
           </div>
         </div>
