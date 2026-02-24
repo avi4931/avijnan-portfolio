@@ -2,12 +2,38 @@
 import { GraduationCap } from 'lucide-react';
 
 const Academics = () => {
-  const academicDetails = [
-    { label: 'Institution', value: 'ASANSOL ENGINEERING COLLEGE' },
-    { label: 'Board/University', value: 'MAKAUT' },
-    { label: 'Program/Degree', value: 'Bachelor of Technology' },
-    { label: 'Branch/Specialization', value: 'ELECTRICAL ENGINEERING' },
-    { label: 'Education Type', value: 'Full Time' },
+  const education = [
+    {
+      degree: 'Bachelor of Technology',
+      shortDegree: 'B.Tech',
+      period: '2018 - 2021',
+      grades: [
+        { label: 'CGPA', value: '8.73/10' },
+        { label: 'Percentage', value: '82.94%' }
+      ],
+      details: [
+        { label: 'Institution', value: 'ASANSOL ENGINEERING COLLEGE' },
+        { label: 'Board/University', value: 'MAKAUT' },
+        { label: 'Program/Degree', value: 'Bachelor of Technology' },
+        { label: 'Branch/Specialization', value: 'ELECTRICAL ENGINEERING' },
+        { label: 'Education Type', value: 'Full Time' },
+      ],
+    },
+    {
+      degree: 'Diploma (3 years)',
+      shortDegree: 'Dip (3 Years)',
+      period: '2015 - 2018',
+      grades: [
+        { label: 'Percentage', value: '73.4%' }
+      ],
+      details: [
+        { label: 'Institution', value: 'APC ROY POLYTECHNIC' },
+        { label: 'Board/University', value: 'WBSCTE' },
+        { label: 'Program/Degree', value: 'Diploma (3 years)' },
+        { label: 'Branch/Specialization', value: 'Electrical Engineering' },
+        { label: 'Education Type', value: 'Full Time' },
+      ],
+    }
   ];
 
   return (
@@ -18,47 +44,59 @@ const Academics = () => {
           Academics
         </h2>
 
-        <div className="glass-morphism rounded-3xl overflow-hidden">
-          <div className="p-8 md:p-12">
-            <div className="flex flex-col md:flex-row md:items-center justify-between gap-6 mb-12">
-              <div className="space-y-2">
-                <div className="flex items-center gap-2">
-                  <h3 className="text-2xl md:text-3xl font-bold font-headline">B.Tech</h3>
-                  <div className="flex gap-1">
-                    <span className="w-2 h-2 rounded-full bg-destructive/50"></span>
-                    <span className="w-2 h-2 rounded-full bg-blue-400/50"></span>
+        <div className="space-y-12">
+          {education.map((edu, index) => (
+            <div key={index} className="glass-morphism rounded-3xl overflow-hidden animate-fade-in" style={{ animationDelay: `${index * 150}ms` }}>
+              <div className="p-8 md:p-12">
+                <div className="flex flex-col md:flex-row md:items-center justify-between gap-6 mb-12">
+                  <div className="space-y-2">
+                    <div className="flex items-center gap-2">
+                      <h3 className="text-2xl md:text-3xl font-bold font-headline">{edu.shortDegree}</h3>
+                      <div className="flex gap-1">
+                        <span className="w-2 h-2 rounded-full bg-destructive/50"></span>
+                        <span className="w-2 h-2 rounded-full bg-blue-400/50"></span>
+                      </div>
+                    </div>
+                    <p className="text-muted-foreground font-medium">{edu.period}</p>
+                  </div>
+
+                  <div className="flex gap-8 items-end">
+                    {edu.grades.map((grade, gIdx) => (
+                      <div key={gIdx} className={`text-right ${gIdx > 0 ? 'border-l border-border/20 pl-8' : ''}`}>
+                        <p className="text-3xl md:text-4xl font-bold text-accent">
+                          {grade.value.split('/')[0]}
+                          {grade.value.includes('/') && (
+                            <span className="text-xs uppercase tracking-tighter text-muted-foreground ml-1">
+                              /{grade.value.split('/')[1]}
+                            </span>
+                          )}
+                          {!grade.value.includes('/') && grade.value.includes('%') && (
+                            <span className="text-lg font-bold text-accent">%</span>
+                          )}
+                        </p>
+                        <p className="text-[10px] uppercase tracking-widest font-bold text-muted-foreground mt-1">
+                          {grade.label}
+                        </p>
+                      </div>
+                    ))}
                   </div>
                 </div>
-                <p className="text-muted-foreground font-medium">2018 - 2021</p>
-              </div>
 
-              <div className="flex gap-8 items-end">
-                <div className="text-right">
-                  <p className="text-3xl md:text-4xl font-bold text-accent">
-                    8.73/10 <span className="text-xs uppercase tracking-tighter text-muted-foreground">CGPA</span>
-                  </p>
-                </div>
-                <div className="text-right border-l border-border/20 pl-8">
-                  <p className="text-3xl md:text-4xl font-bold text-accent">
-                    82.94<span className="text-lg">%</span>
-                  </p>
+                <div className="grid grid-cols-1 md:grid-cols-2 gap-y-6 gap-x-12">
+                  {edu.details.map((detail) => (
+                    <div key={detail.label} className="flex flex-col gap-1 border-b border-border/10 pb-4 group">
+                      <span className="text-xs font-bold uppercase tracking-widest text-muted-foreground group-hover:text-accent transition-colors">
+                        {detail.label}
+                      </span>
+                      <span className="text-lg font-medium text-foreground/90">
+                        {detail.value}
+                      </span>
+                    </div>
+                  ))}
                 </div>
               </div>
             </div>
-
-            <div className="grid grid-cols-1 md:grid-cols-2 gap-y-6 gap-x-12">
-              {academicDetails.map((detail) => (
-                <div key={detail.label} className="flex flex-col gap-1 border-b border-border/10 pb-4">
-                  <span className="text-xs font-bold uppercase tracking-widest text-muted-foreground">
-                    {detail.label}
-                  </span>
-                  <span className="text-lg font-medium text-foreground/90">
-                    {detail.value}
-                  </span>
-                </div>
-              ))}
-            </div>
-          </div>
+          ))}
         </div>
       </div>
     </section>
