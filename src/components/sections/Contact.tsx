@@ -3,6 +3,7 @@ import { Button } from '@/components/ui/button';
 import { Input } from '@/components/ui/input';
 import { Textarea } from '@/components/ui/textarea';
 import { Mail, MapPin, Phone, Github, Linkedin, Twitter } from 'lucide-react';
+import Image from 'next/image';
 
 const Contact = () => {
   return (
@@ -10,7 +11,7 @@ const Contact = () => {
       <div className="absolute top-0 right-0 w-96 h-96 bg-primary/5 rounded-full blur-3xl -z-10 translate-x-1/2"></div>
       
       <div className="max-w-7xl mx-auto space-y-20">
-        {/* Top Section: Info and Video */}
+        {/* Top Section: Info and Image */}
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
           <div className="space-y-10">
             <div className="space-y-4">
@@ -38,13 +39,12 @@ const Contact = () => {
 
           <div className="relative group">
             <div className="absolute inset-0 bg-accent/20 rounded-3xl blur-2xl group-hover:bg-accent/30 transition-all -z-10"></div>
-            <div className="relative aspect-square md:aspect-video lg:aspect-square w-full max-w-lg mx-auto overflow-hidden rounded-3xl border border-white/10 glass-morphism bg-black shadow-2xl">
-              <video
-                src="/video.mp4"
-                autoPlay
-                loop
-                muted
-                playsInline
+            <div className="relative aspect-square w-full max-w-lg mx-auto overflow-hidden rounded-3xl border border-white/10 glass-morphism bg-black shadow-2xl">
+              <Image
+                src="/ThankYou.gif"
+                alt="Thank You"
+                fill
+                unoptimized
                 className="object-cover w-full h-full opacity-90 group-hover:opacity-100 transition-opacity duration-500"
               />
               <div className="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent pointer-events-none"></div>
