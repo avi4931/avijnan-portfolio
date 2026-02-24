@@ -9,19 +9,19 @@ const About = () => {
   ];
 
   return (
-    <section id="about" className="py-24 px-6 bg-black/20 relative overflow-hidden">
+    <section id="about" className="py-24 px-6 bg-black/5 dark:bg-black/20 relative overflow-hidden">
       {/* Decorative Vector Animations */}
-      <div className="absolute inset-0 pointer-events-none opacity-20 dark:opacity-10">
-        <div className="absolute top-10 left-10 animate-float">
+      <div className="absolute inset-0 pointer-events-none opacity-40 dark:opacity-60">
+        <div className="absolute top-10 left-10 animate-float drop-shadow-[0_0_15px_rgba(0,188,212,0.4)]">
           <Plus className="h-12 w-12 text-accent" />
         </div>
-        <div className="absolute bottom-20 left-1/4 animate-float [animation-delay:1s]">
+        <div className="absolute bottom-20 left-1/4 animate-float [animation-delay:1s] drop-shadow-[0_0_15px_rgba(63,81,181,0.4)]">
           <Minus className="h-16 w-16 text-primary" />
         </div>
-        <div className="absolute top-1/2 right-10 animate-float [animation-delay:2s]">
+        <div className="absolute top-1/2 right-10 animate-float [animation-delay:2s] drop-shadow-[0_0_15px_rgba(0,188,212,0.4)]">
           <X className="h-14 w-14 text-accent" />
         </div>
-        <div className="absolute top-20 right-1/4 animate-float [animation-delay:1.5s]">
+        <div className="absolute top-20 right-1/4 animate-float [animation-delay:1.5s] drop-shadow-[0_0_15px_rgba(63,81,181,0.4)]">
           <Percent className="h-10 w-10 text-primary" />
         </div>
       </div>
@@ -30,7 +30,7 @@ const About = () => {
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-16">
           <div className="lg:col-span-5 space-y-6">
             <h2 className="text-3xl md:text-4xl font-headline font-bold">
-              Driven by <span className="text-accent">Innovation</span> & Strategy
+              Driven by <span className="text-accent text-glow">Innovation</span> & Strategy
             </h2>
             <div className="space-y-4 text-muted-foreground text-lg leading-relaxed">
               <p>
@@ -82,7 +82,7 @@ const About = () => {
 
 const ExperienceItem = ({ role, company, period }: { role: string; company: string; period: string }) => (
   <div className="relative pl-8 border-l-2 border-white/10 group">
-    <div className="absolute left-[-9px] top-1.5 w-4 h-4 rounded-full bg-secondary group-hover:bg-accent transition-colors"></div>
+    <div className="absolute left-[-9px] top-1.5 w-4 h-4 rounded-full bg-secondary group-hover:bg-accent transition-colors shadow-[0_0_8px_rgba(0,188,212,0.3)]"></div>
     <div className="space-y-1">
       <h4 className="text-xl font-semibold text-foreground">{role}</h4>
       <div className="flex justify-between items-center text-sm">
