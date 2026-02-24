@@ -36,6 +36,12 @@
       "description": "Notebook mockup for contact information",
       "imageUrl": "https://picsum.photos/seed/notebook/1200/800",
       "imageHint": "notebook mockup"
+    },
+    {
+      "id": "research-paper",
+      "description": "Study of Automatic Solar Power based Micro-irrigation System",
+      "imageUrl": "/Research Paper.jpg",
+      "imageHint": "research paper"
     }
   ]
 }

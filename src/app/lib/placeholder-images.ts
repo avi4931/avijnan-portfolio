@@ -36,5 +36,11 @@ export const PlaceHolderImages: ImagePlaceholder[] = [
     "description": "Professional contact illustration",
     "imageUrl": "https://picsum.photos/seed/contact/800/800",
     "imageHint": "business communication"
+  },
+  {
+    "id": "research-paper",
+    "description": "Study of Automatic Solar Power based Micro-irrigation System",
+    "imageUrl": "/Research Paper.jpg",
+    "imageHint": "research paper"
   }
 ];
