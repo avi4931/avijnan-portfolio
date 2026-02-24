@@ -10,7 +10,6 @@ import { PlaceHolderImages } from '@/app/lib/placeholder-images';
 export default function PublicationsPage() {
   const images = Array.isArray(PlaceHolderImages) ? PlaceHolderImages : [];
   const researchImg1 = images.find(img => img.id === 'research-paper');
-  const researchImg2 = images.find(img => img.id === 'research-paper-2');
 
   const publications = [
     {
@@ -19,7 +18,7 @@ export default function PublicationsPage() {
       date: "March 2019",
       description: "An in-depth look at creating intuitive and engaging user interfaces with modern design principles.",
       link: null,
-      image: researchImg2?.imageUrl || 'https://picsum.photos/seed/fuzzy-logic/800/600'
+      image: null
     },
     {
       title: "Study of Automatic Solar Power based Micro-irrigation System",
@@ -44,17 +43,19 @@ export default function PublicationsPage() {
           {publications.map((pub, index) => (
             <Card key={index} className="glass-morphism border-white/10 overflow-hidden rounded-3xl group hover:border-accent/50 transition-all duration-500 shadow-2xl shadow-black/50 hover:shadow-[0_0_50px_rgba(0,188,212,0.2)]">
               <div className="grid grid-cols-1 lg:grid-cols-12">
-                <div className="lg:col-span-4 relative h-64 lg:h-auto overflow-hidden">
-                  <Image
-                    src={pub.image}
-                    alt={pub.title}
-                    fill
-                    className="object-cover transition-transform duration-700 group-hover:scale-110"
-                    data-ai-hint="research paper"
-                  />
-                  <div className="absolute inset-0 bg-gradient-to-r from-background/20 to-transparent pointer-events-none" />
-                </div>
-                <div className="lg:col-span-8 flex flex-col relative">
+                {pub.image && (
+                  <div className="lg:col-span-4 relative h-64 lg:h-auto overflow-hidden">
+                    <Image
+                      src={pub.image}
+                      alt={pub.title}
+                      fill
+                      className="object-cover transition-transform duration-700 group-hover:scale-110"
+                      data-ai-hint="research paper"
+                    />
+                    <div className="absolute inset-0 bg-gradient-to-r from-background/20 to-transparent pointer-events-none" />
+                  </div>
+                )}
+                <div className={`${pub.image ? 'lg:col-span-8' : 'lg:col-span-12'} flex flex-col relative`}>
                   {/* Decorative Glow Spot */}
                   <div className="absolute -top-24 -right-24 w-48 h-48 bg-accent/10 blur-[80px] rounded-full pointer-events-none group-hover:bg-accent/20 transition-colors duration-500" />
                   
