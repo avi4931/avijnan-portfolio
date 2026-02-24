@@ -8,7 +8,7 @@ const Contact = () => {
       <div className="absolute top-0 right-0 w-96 h-96 bg-primary/5 rounded-full blur-3xl -z-10 translate-x-1/2"></div>
       
       <div className="max-w-7xl mx-auto">
-        <div className="grid grid-cols-1 lg:grid-cols-12 gap-16 items-start">
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-16 items-center">
           {/* Left Column: Content & Info */}
           <div className="lg:col-span-7 space-y-12">
             <div className="space-y-4">
@@ -45,18 +45,18 @@ const Contact = () => {
             </div>
           </div>
 
-          {/* Right Column: Visual */}
-          <div className="lg:col-span-5 flex justify-center lg:justify-end sticky top-32">
-            <div className="relative group">
+          {/* Right Column: Visual (The marked section) */}
+          <div className="lg:col-span-5 flex justify-center lg:justify-end">
+            <div className="relative group w-full max-w-md lg:max-w-full">
               {/* Decorative background glow */}
               <div className="absolute inset-0 bg-accent/20 blur-3xl rounded-full scale-75 group-hover:scale-100 transition-transform duration-700"></div>
               
-              <div className="relative w-64 h-64 md:w-80 md:h-80 lg:w-96 lg:h-96 rounded-3xl overflow-hidden glass-morphism p-3 shadow-2xl border-white/10">
+              <div className="relative aspect-square rounded-3xl overflow-hidden glass-morphism p-3 shadow-2xl border-white/10">
                 <Image 
                   src="/ThankYou.gif" 
                   alt="Thank You" 
-                  width={500} 
-                  height={500} 
+                  width={600} 
+                  height={600} 
                   unoptimized 
                   className="rounded-2xl grayscale hover:grayscale-0 transition-all duration-700 w-full h-full object-cover"
                 />
