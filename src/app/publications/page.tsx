@@ -12,7 +12,7 @@ export default function PublicationsPage() {
       publisher: "Springer",
       date: "August 2021",
       description: "This improve farmers' agricultural production methodology, so that maximum yield is achieved without much difficulty.",
-      link: "#"
+      link: "https://link.springer.com/chapter/10.1007/978-981-16-9154-6_64"
     }
   ];
 
@@ -42,9 +42,11 @@ export default function PublicationsPage() {
                 </p>
               </CardContent>
               <CardFooter className="px-8 md:px-12 pb-10">
-                <Button variant="link" className="p-0 text-accent font-semibold flex items-center gap-2 hover:no-underline group/link">
-                  Read Publication 
-                  <ArrowRight className="h-4 w-4 transition-transform group-hover/link:translate-x-1" />
+                <Button asChild variant="link" className="p-0 text-accent font-semibold flex items-center gap-2 hover:no-underline group/link">
+                  <a href={pub.link} target="_blank" rel="noopener noreferrer">
+                    Read Publication 
+                    <ArrowRight className="h-4 w-4 transition-transform group-hover/link:translate-x-1" />
+                  </a>
                 </Button>
               </CardFooter>
             </Card>
