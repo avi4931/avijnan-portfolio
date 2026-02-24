@@ -5,7 +5,9 @@ import About from '@/components/sections/About';
 import Academics from '@/components/sections/Academics';
 import Projects from '@/components/sections/Projects';
 import Contact from '@/components/sections/Contact';
+import Feedback from '@/components/sections/Feedback';
 import Footer from '@/components/layout/Footer';
+import { Toaster } from '@/components/ui/toaster';
 
 export default function Home() {
   return (
@@ -45,7 +47,9 @@ export default function Home() {
 
       <Projects />
       <Contact />
+      <Feedback />
       <Footer />
+      <Toaster />
     </main>
   );
 }
