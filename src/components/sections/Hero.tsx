@@ -27,13 +27,13 @@ const Hero = () => {
       <div className="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
         <div className="space-y-8 animate-fade-in">
           <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-accent/10 border border-accent/20 text-accent text-xs font-bold uppercase tracking-wider">
-            <Eye className="h-3 w-3" />
+            < Eye className="h-3 w-3" />
             {views.toLocaleString()} Impressions
           </div>
           
           <div className="space-y-4">
             <h1 className="text-5xl md:text-7xl font-headline font-bold leading-tight">
-              I&apos;m <span className="text-glow">Avijnan Bardhan</span>
+              I&apos;m <span className="text-accent">Avijnan Bardhan</span>
             </h1>
             <p className="text-xl md:text-2xl text-muted-foreground max-w-lg leading-relaxed">
               PGDM (FinTech) student with 3 years of experience in Salesforce CRM development, Veeva CRM implementation, and data-driven process automation.
