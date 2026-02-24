@@ -13,16 +13,16 @@ import {
 
 const Navbar = () => {
   const mainNavItems = [
-    { name: 'About', href: '#about' },
-    { name: 'Projects', href: '#projects' },
-    { name: 'Contact', href: '#contact' },
+    { name: 'About', href: '/#about' },
+    { name: 'Projects', href: '/#projects' },
+    { name: 'Contact', href: '/#contact' },
   ];
 
   const extendedNavItems = [
-    { name: 'Work Experience', href: '#work-experience' },
-    { name: 'Academics', href: '#academics' },
-    { name: 'Certifications', href: '#certifications' },
-    { name: 'Publications', href: '#publications' },
+    { name: 'Work Experience', href: '/#work-experience' },
+    { name: 'Academics', href: '/academics' },
+    { name: 'Certifications', href: '/certifications' },
+    { name: 'Publications', href: '/publications' },
   ];
 
   return (
