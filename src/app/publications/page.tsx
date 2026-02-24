@@ -18,7 +18,7 @@ export default function PublicationsPage() {
       publisher: "Springer",
       date: "March 2019",
       description: "An in-depth look at creating intuitive and engaging user interfaces with modern design principles.",
-      link: "#",
+      link: null,
       image: researchImg2?.imageUrl || 'https://picsum.photos/seed/fuzzy-logic/800/600'
     },
     {
@@ -73,14 +73,16 @@ export default function PublicationsPage() {
                       &ldquo;{pub.description}&rdquo;
                     </p>
                   </CardContent>
-                  <CardFooter className="px-8 md:px-12 pb-10 relative z-10">
-                    <Button asChild variant="link" className="p-0 text-accent font-semibold flex items-center gap-2 hover:no-underline group/link">
-                      <a href={pub.link} target="_blank" rel="noopener noreferrer">
-                        Read Publication 
-                        <ArrowRight className="h-4 w-4 transition-transform group-hover/link:translate-x-2" />
-                      </a>
-                    </Button>
-                  </CardFooter>
+                  {pub.link && (
+                    <CardFooter className="px-8 md:px-12 pb-10 relative z-10">
+                      <Button asChild variant="link" className="p-0 text-accent font-semibold flex items-center gap-2 hover:no-underline group/link">
+                        <a href={pub.link} target="_blank" rel="noopener noreferrer">
+                          Read Publication 
+                          <ArrowRight className="h-4 w-4 transition-transform group-hover/link:translate-x-2" />
+                        </a>
+                      </Button>
+                    </CardFooter>
+                  )}
                 </div>
               </div>
             </Card>
