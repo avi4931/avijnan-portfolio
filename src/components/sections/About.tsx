@@ -1,4 +1,5 @@
 import { Badge } from '@/components/ui/badge';
+import { Plus, Minus, X, Percent } from 'lucide-react';
 
 const About = () => {
   const skills = [
@@ -8,8 +9,24 @@ const About = () => {
   ];
 
   return (
-    <section id="about" className="py-24 px-6 bg-black/20">
-      <div className="max-w-7xl mx-auto">
+    <section id="about" className="py-24 px-6 bg-black/20 relative overflow-hidden">
+      {/* Decorative Vector Animations */}
+      <div className="absolute inset-0 pointer-events-none opacity-20 dark:opacity-10">
+        <div className="absolute top-10 left-10 animate-float">
+          <Plus className="h-12 w-12 text-accent" />
+        </div>
+        <div className="absolute bottom-20 left-1/4 animate-float [animation-delay:1s]">
+          <Minus className="h-16 w-16 text-primary" />
+        </div>
+        <div className="absolute top-1/2 right-10 animate-float [animation-delay:2s]">
+          <X className="h-14 w-14 text-accent" />
+        </div>
+        <div className="absolute top-20 right-1/4 animate-float [animation-delay:1.5s]">
+          <Percent className="h-10 w-10 text-primary" />
+        </div>
+      </div>
+
+      <div className="max-w-7xl mx-auto relative z-10">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-16">
           <div className="lg:col-span-5 space-y-6">
             <h2 className="text-3xl md:text-4xl font-headline font-bold">
