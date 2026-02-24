@@ -42,6 +42,12 @@
       "description": "Study of Automatic Solar Power based Micro-irrigation System",
       "imageUrl": "/Research Paper.jpg",
       "imageHint": "research paper"
+    },
+    {
+      "id": "research-paper-2",
+      "description": "Application of a Hesitant Fuzzy Programming Technique",
+      "imageUrl": "https://picsum.photos/seed/fuzzy-logic/800/600",
+      "imageHint": "abstract mathematics"
     }
   ]
 }

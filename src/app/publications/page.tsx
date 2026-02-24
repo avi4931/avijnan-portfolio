@@ -9,16 +9,25 @@ import { PlaceHolderImages } from '@/app/lib/placeholder-images';
 
 export default function PublicationsPage() {
   const images = Array.isArray(PlaceHolderImages) ? PlaceHolderImages : [];
-  const researchImg = images.find(img => img.id === 'research-paper');
+  const researchImg1 = images.find(img => img.id === 'research-paper');
+  const researchImg2 = images.find(img => img.id === 'research-paper-2');
 
   const publications = [
+    {
+      title: "Application of a Hesitant Fuzzy Programming Technique",
+      publisher: "Springer",
+      date: "March 2019",
+      description: "An in-depth look at creating intuitive and engaging user interfaces with modern design principles.",
+      link: "#",
+      image: researchImg2?.imageUrl || 'https://picsum.photos/seed/fuzzy-logic/800/600'
+    },
     {
       title: "Study of Automatic Solar Power based Micro-irrigation System",
       publisher: "Springer",
       date: "August 2021",
       description: "This improve farmers' agricultural production methodology, so that maximum yield is achieved without much difficulty.",
       link: "https://link.springer.com/chapter/10.1007/978-981-16-9154-6_64",
-      image: researchImg?.imageUrl || '/Research Paper.jpg'
+      image: researchImg1?.imageUrl || '/Research Paper.jpg'
     }
   ];
 
