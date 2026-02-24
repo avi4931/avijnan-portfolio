@@ -38,15 +38,16 @@ const Contact = () => {
 
           <div className="relative group">
             <div className="absolute inset-0 bg-accent/20 rounded-3xl blur-2xl group-hover:bg-accent/30 transition-all -z-10"></div>
-            <div className="relative aspect-square md:aspect-video lg:aspect-square w-full max-w-lg mx-auto overflow-hidden rounded-3xl border border-white/10 glass-morphism bg-black">
+            <div className="relative aspect-square md:aspect-video lg:aspect-square w-full max-w-lg mx-auto overflow-hidden rounded-3xl border border-white/10 glass-morphism bg-black shadow-2xl">
               <video
                 src="/video.mp4"
                 autoPlay
                 loop
                 muted
                 playsInline
-                className="object-cover w-full h-full opacity-80 group-hover:opacity-100 transition-opacity duration-500"
+                className="object-cover w-full h-full opacity-90 group-hover:opacity-100 transition-opacity duration-500"
               />
+              <div className="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent pointer-events-none"></div>
             </div>
           </div>
         </div>
@@ -62,22 +63,22 @@ const Contact = () => {
             <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
               <div className="space-y-2">
                 <label className="text-sm font-medium">Name</label>
-                <Input placeholder="Avijnan Bardhan" className="bg-white/5 border-white/10" />
+                <Input placeholder="Avijnan Bardhan" className="bg-white/5 border-white/10 focus:border-accent/50" />
               </div>
               <div className="space-y-2">
                 <label className="text-sm font-medium">Email</label>
-                <Input placeholder="ricavjason@gmail.com" className="bg-white/5 border-white/10" />
+                <Input placeholder="ricavjason@gmail.com" className="bg-white/5 border-white/10 focus:border-accent/50" />
               </div>
             </div>
             <div className="space-y-2">
               <label className="text-sm font-medium">Subject</label>
-              <Input placeholder="Project Inquiry" className="bg-white/5 border-white/10" />
+              <Input placeholder="Project Inquiry" className="bg-white/5 border-white/10 focus:border-accent/50" />
             </div>
             <div className="space-y-2">
               <label className="text-sm font-medium">Message</label>
-              <Textarea placeholder="Tell me more about your project..." className="min-h-[150px] bg-white/5 border-white/10" />
+              <Textarea placeholder="Tell me more about your project..." className="min-h-[150px] bg-white/5 border-white/10 focus:border-accent/50" />
             </div>
-            <Button size="lg" className="w-full bg-accent hover:bg-accent/90 text-white font-bold h-12 rounded-xl">
+            <Button size="lg" className="w-full bg-accent hover:bg-accent/90 text-white font-bold h-12 rounded-xl transition-all hover:scale-[1.01] active:scale-[0.99]">
               Send Message
             </Button>
           </div>
@@ -89,7 +90,7 @@ const Contact = () => {
 
 const ContactInfoItem = ({ icon, label, value }: { icon: React.ReactNode; label: string; value: string }) => (
   <div className="flex items-center gap-4 group">
-    <div className="p-3 bg-secondary rounded-xl text-accent group-hover:bg-accent group-hover:text-white transition-all">
+    <div className="p-3 bg-secondary rounded-xl text-accent group-hover:bg-accent group-hover:text-white transition-all duration-300">
       {icon}
     </div>
     <div>
@@ -100,7 +101,7 @@ const ContactInfoItem = ({ icon, label, value }: { icon: React.ReactNode; label:
 );
 
 const SocialIcon = ({ href, icon }: { href: string; icon: React.ReactNode }) => (
-  <a href={href} target="_blank" rel="noopener noreferrer" className="p-3 bg-white/5 hover:bg-accent hover:text-white rounded-full transition-all text-muted-foreground">
+  <a href={href} target="_blank" rel="noopener noreferrer" className="p-3 bg-white/5 hover:bg-accent hover:text-white rounded-full transition-all duration-300 text-muted-foreground shadow-sm">
     {icon}
   </a>
 );
