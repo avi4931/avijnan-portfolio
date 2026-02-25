@@ -51,7 +51,7 @@ export default function PublicationsPage() {
                         src={pub.image}
                         alt={pub.title}
                         fill
-                        className="object-cover transition-transform duration-700 group-hover:scale-110"
+                        className="object-cover transition-transform duration-700"
                         data-ai-hint="research paper"
                       />
                       <div className="absolute inset-0 bg-gradient-to-r from-background/20 to-transparent pointer-events-none" />
@@ -100,7 +100,7 @@ export default function PublicationsPage() {
                   src="/INv.webp" 
                   alt="Innovation Visual" 
                   fill
-                  className="rounded-2xl grayscale hover:grayscale-0 transition-all duration-500 object-cover"
+                  className="rounded-2xl transition-all duration-500 object-cover"
                   data-ai-hint="innovation abstract"
                 />
               </div>

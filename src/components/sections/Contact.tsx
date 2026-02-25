@@ -1,3 +1,4 @@
+
 import { Mail, MapPin, Phone, Github, Linkedin, Twitter } from 'lucide-react';
 import Image from 'next/image';
 
@@ -56,7 +57,7 @@ const Contact = () => {
                   width={600} 
                   height={600} 
                   unoptimized 
-                  className="rounded-2xl grayscale hover:grayscale-0 transition-all duration-500 w-full h-full object-cover"
+                  className="rounded-2xl transition-all duration-500 w-full h-full object-cover"
                 />
               </div>
             </div>

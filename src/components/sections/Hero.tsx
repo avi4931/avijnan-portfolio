@@ -71,7 +71,7 @@ const Hero = () => {
                 alt="Avijnan Bardhan"
                 width={600}
                 height={600}
-                className="object-cover w-full h-full grayscale hover:grayscale-0 transition-all duration-500"
+                className="object-cover w-full h-full transition-all duration-500"
                 data-ai-hint={profileImg?.imageHint || "professional developer"}
               />
             </div>
