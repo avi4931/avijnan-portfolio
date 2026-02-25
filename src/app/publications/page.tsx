@@ -33,50 +33,50 @@ export default function PublicationsPage() {
   return (
     <main className="min-h-screen">
       <Navbar />
-      <div className="max-w-7xl mx-auto py-32 px-6">
-        <div className="flex items-center gap-4 mb-12">
-          <BookOpen className="h-10 w-10 text-accent" />
-          <h1 className="text-4xl md:text-6xl font-headline font-bold">Publications</h1>
+      <div className="max-w-7xl mx-auto py-24 md:py-32 px-6">
+        <div className="flex items-center gap-4 mb-10 md:mb-12">
+          <BookOpen className="h-8 w-8 md:h-10 md:w-10 text-accent" />
+          <h1 className="text-3xl md:text-6xl font-headline font-bold">Publications</h1>
         </div>
         
-        <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 md:gap-12 items-start">
           {/* Left Column: Publication Cards */}
-          <div className="lg:col-span-8 space-y-12">
+          <div className="lg:col-span-8 space-y-8 md:space-y-12">
             {publications.map((pub, index) => (
               <Card key={index} className="glass-morphism border-white/10 overflow-hidden rounded-3xl group hover:border-accent/50 transition-all duration-500 shadow-2xl shadow-black/50 hover:shadow-[0_0_50px_rgba(0,188,212,0.2)]">
-                <div className="grid grid-cols-1 lg:grid-cols-12">
+                <div className="grid grid-cols-1 sm:grid-cols-12">
                   {pub.image && (
-                    <div className="lg:col-span-4 relative h-64 lg:h-auto overflow-hidden">
+                    <div className="sm:col-span-4 relative h-48 sm:h-auto overflow-hidden">
                       <Image
                         src={pub.image}
                         alt={pub.title}
                         fill
-                        className="object-cover transition-transform duration-700"
+                        className="object-cover"
                         data-ai-hint="research paper"
                       />
                       <div className="absolute inset-0 bg-gradient-to-r from-background/20 to-transparent pointer-events-none" />
                     </div>
                   )}
-                  <div className={`${pub.image ? 'lg:col-span-8' : 'lg:col-span-12'} flex flex-col relative`}>
-                    <div className="absolute -top-24 -right-24 w-48 h-48 bg-accent/10 blur-[80px] rounded-full pointer-events-none group-hover:bg-accent/20 transition-colors duration-500" />
+                  <div className={`${pub.image ? 'sm:col-span-8' : 'sm:col-span-12'} flex flex-col relative`}>
+                    <div className="absolute -top-12 -right-12 sm:-top-24 sm:-right-24 w-32 h-32 sm:w-48 sm:h-48 bg-accent/10 blur-[60px] sm:blur-[80px] rounded-full pointer-events-none group-hover:bg-accent/20 transition-colors duration-500" />
                     
-                    <CardHeader className="pt-8 px-8 md:px-12 relative z-10">
-                      <CardTitle className="text-2xl md:text-3xl font-bold font-headline group-hover:text-accent transition-colors duration-300">
+                    <CardHeader className="pt-6 sm:pt-8 px-6 sm:px-10 md:px-12 relative z-10">
+                      <CardTitle className="text-xl md:text-3xl font-bold font-headline group-hover:text-accent transition-colors duration-300">
                         {pub.title}
                       </CardTitle>
-                      <p className="text-muted-foreground text-sm font-medium mt-2 flex items-center gap-2">
+                      <p className="text-muted-foreground text-xs md:text-sm font-medium mt-2 flex items-center flex-wrap gap-2">
                         <span className="text-accent">{pub.publisher}</span> 
-                        <span className="w-1 h-1 rounded-full bg-border" /> 
-                        {pub.date}
+                        <span className="hidden sm:inline w-1 h-1 rounded-full bg-border" /> 
+                        <span>{pub.date}</span>
                       </p>
                     </CardHeader>
-                    <CardContent className="px-8 md:px-12 pb-6 flex-grow relative z-10">
-                      <p className="text-muted-foreground text-lg leading-relaxed italic border-l-2 border-accent/20 pl-6 py-2">
+                    <CardContent className="px-6 sm:px-10 md:px-12 pb-6 flex-grow relative z-10">
+                      <p className="text-muted-foreground text-base md:text-lg leading-relaxed italic border-l-2 border-accent/20 pl-4 md:pl-6 py-2">
                         &ldquo;{pub.description}&rdquo;
                       </p>
                     </CardContent>
                     {pub.link && (
-                      <CardFooter className="px-8 md:px-12 pb-10 relative z-10">
+                      <CardFooter className="px-6 sm:px-10 md:px-12 pb-8 sm:pb-10 relative z-10">
                         <Button asChild variant="link" className="p-0 text-accent font-semibold flex items-center gap-2 hover:no-underline group/link">
                           <a href={pub.link} target="_blank" rel="noopener noreferrer">
                             Read Publication 
@@ -91,11 +91,11 @@ export default function PublicationsPage() {
             ))}
           </div>
 
-          {/* Right Column: Visual Element */}
-          <div className="lg:col-span-4 sticky top-24">
-            <div className="relative group">
+          {/* Right Column: Visual Element - Hidden on mobile or moved */}
+          <div className="lg:col-span-4 lg:sticky lg:top-24 mt-8 lg:mt-0">
+            <div className="relative group max-w-sm mx-auto lg:max-w-none">
               <div className="absolute inset-0 bg-accent/20 blur-3xl rounded-full scale-75 group-hover:scale-100 transition-transform duration-700"></div>
-              <div className="relative aspect-[3/4] rounded-3xl overflow-hidden glass-morphism p-3 shadow-2xl border-white/10">
+              <div className="relative aspect-[4/5] sm:aspect-[3/4] rounded-3xl overflow-hidden glass-morphism p-2 sm:p-3 shadow-2xl border-white/10">
                 <Image 
                   src="/INv.webp" 
                   alt="Innovation Visual" 

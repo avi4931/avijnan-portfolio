@@ -67,18 +67,18 @@ const Academics = () => {
   ];
 
   return (
-    <section id="academics" className="py-24 px-6 border-t border-border/5 bg-secondary/5">
+    <section id="academics" className="py-20 md:py-24 px-6 border-t border-border/5 bg-secondary/5">
       <div className="max-w-7xl mx-auto">
-        <h2 className="text-3xl md:text-5xl font-headline font-bold mb-12 flex items-center gap-4">
+        <h2 className="text-3xl md:text-5xl font-headline font-bold mb-10 md:mb-12 flex items-center gap-4">
           <GraduationCap className="h-8 w-8 md:h-12 md:w-12 text-accent" />
           Academics
         </h2>
 
-        <div className="space-y-12">
+        <div className="space-y-8 md:space-y-12">
           {education.map((edu, index) => (
             <div key={index} className="glass-morphism rounded-3xl overflow-hidden animate-fade-in" style={{ animationDelay: `${index * 150}ms` }}>
-              <div className="p-8 md:p-12">
-                <div className="flex flex-col md:flex-row md:items-center justify-between gap-6 mb-12">
+              <div className="p-6 md:p-12">
+                <div className="flex flex-col md:flex-row md:items-center justify-between gap-6 mb-8 md:mb-12">
                   <div className="space-y-2">
                     <div className="flex items-center gap-2">
                       <h3 className="text-2xl md:text-3xl font-bold font-headline">{edu.shortDegree}</h3>
@@ -87,12 +87,12 @@ const Academics = () => {
                         <span className="w-2 h-2 rounded-full bg-blue-400/50"></span>
                       </div>
                     </div>
-                    <p className="text-muted-foreground font-medium">{edu.period}</p>
+                    <p className="text-sm md:text-base text-muted-foreground font-medium">{edu.period}</p>
                   </div>
 
-                  <div className="flex gap-8 items-end">
+                  <div className="flex flex-wrap gap-6 md:gap-8 md:items-end">
                     {edu.grades.map((grade, gIdx) => (
-                      <div key={gIdx} className={`text-right ${gIdx > 0 ? 'border-l border-border/20 pl-8' : ''}`}>
+                      <div key={gIdx} className={`text-left sm:text-right ${gIdx > 0 ? 'sm:border-l border-border/20 sm:pl-8' : ''}`}>
                         <p className="text-3xl md:text-4xl font-bold text-accent">
                           {grade.value.split('/')[0]}
                           {grade.value.includes('/') && (
@@ -115,10 +115,10 @@ const Academics = () => {
                 <div className="grid grid-cols-1 md:grid-cols-2 gap-y-6 gap-x-12">
                   {edu.details.map((detail) => (
                     <div key={detail.label} className="flex flex-col gap-1 border-b border-border/10 pb-4 group">
-                      <span className="text-xs font-bold uppercase tracking-widest text-muted-foreground group-hover:text-accent transition-colors">
+                      <span className="text-[10px] md:text-xs font-bold uppercase tracking-widest text-muted-foreground group-hover:text-accent transition-colors">
                         {detail.label}
                       </span>
-                      <span className="text-lg font-medium text-foreground/90">
+                      <span className="text-base md:text-lg font-medium text-foreground/90">
                         {detail.value}
                       </span>
                     </div>
