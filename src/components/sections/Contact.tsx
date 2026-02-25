@@ -1,50 +1,9 @@
-
 import { Mail, MapPin, Phone, Github, Linkedin, Twitter } from 'lucide-react';
 import Image from 'next/image';
 
 const Contact = () => {
   return (
     <section id="contact" className="py-24 px-6 relative overflow-hidden bg-background border-t border-border/5">
-      {/* Spaceship Vector Animations using ship.jpg */}
-      <div className="absolute inset-0 pointer-events-none z-0">
-        <div className="absolute left-[10%] bottom-[-10%] animate-rocket">
-          <Image 
-            src="/ship.jpg" 
-            alt="Ship Animation" 
-            width={40} 
-            height={40} 
-            className="opacity-30"
-          />
-        </div>
-        <div className="absolute left-[40%] bottom-[-10%] animate-rocket [animation-delay:4s] [animation-duration:15s]">
-          <Image 
-            src="/ship.jpg" 
-            alt="Ship Animation" 
-            width={60} 
-            height={60} 
-            className="opacity-20"
-          />
-        </div>
-        <div className="absolute left-[70%] bottom-[-10%] animate-rocket [animation-delay:7s] [animation-duration:10s]">
-          <Image 
-            src="/ship.jpg" 
-            alt="Ship Animation" 
-            width={50} 
-            height={50} 
-            className="opacity-40"
-          />
-        </div>
-        <div className="absolute left-[90%] bottom-[-10%] animate-rocket [animation-delay:2s] [animation-duration:18s]">
-          <Image 
-            src="/ship.jpg" 
-            alt="Ship Animation" 
-            width={30} 
-            height={30} 
-            className="opacity-30"
-          />
-        </div>
-      </div>
-
       <div className="absolute top-0 right-0 w-96 h-96 bg-primary/5 rounded-full blur-3xl -z-10 translate-x-1/2"></div>
       
       <div className="max-w-7xl mx-auto relative z-10">
@@ -97,7 +56,7 @@ const Contact = () => {
                   width={600} 
                   height={600} 
                   unoptimized 
-                  className="rounded-2xl grayscale hover:grayscale-0 transition-all duration-700 w-full h-full object-cover"
+                  className="rounded-2xl grayscale hover:grayscale-0 transition-all duration-500 w-full h-full object-cover"
                 />
               </div>
             </div>
