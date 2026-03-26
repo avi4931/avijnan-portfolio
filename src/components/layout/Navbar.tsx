@@ -1,4 +1,7 @@
 
+'use client';
+
+import { useState, useEffect } from 'react';
 import Link from 'next/link';
 import { Button } from '@/components/ui/button';
 import { ModeToggle } from '@/components/ui/mode-toggle';
@@ -12,6 +15,12 @@ import {
 } from "@/components/ui/sheet";
 
 const Navbar = () => {
+  const [mounted, setMounted] = useState(false);
+
+  useEffect(() => {
+    setMounted(true);
+  }, []);
+
   const mainNavItems = [
     { name: 'About', href: '/#about' },
     { name: 'Projects', href: '/#projects' },
@@ -29,37 +38,41 @@ const Navbar = () => {
     <nav className="fixed top-0 left-0 right-0 z-50 glass-morphism border-b border-border/10">
       <div className="max-w-7xl mx-auto px-6 h-16 flex items-center justify-between">
         <div className="flex items-center gap-4">
-          <Sheet>
-            <SheetTrigger asChild>
-              <Button variant="ghost" size="icon" className="hover:bg-accent/10">
-                <Menu className="h-6 w-6" />
-                <span className="sr-only">Toggle Menu</span>
-              </Button>
-            </SheetTrigger>
-            <SheetContent side="left" className="w-[300px] glass-morphism border-r border-border/10">
-              <SheetHeader className="mb-8">
-                <SheetTitle className="text-2xl font-bold tracking-tighter text-accent text-left">
-                  MENU
-                </SheetTitle>
-              </SheetHeader>
-              <div className="flex flex-col gap-6">
-                <div className="space-y-4">
-                  <h4 className="text-xs font-bold uppercase tracking-widest text-muted-foreground px-2">Navigation</h4>
-                  <div className="flex flex-col gap-2">
-                    {[...mainNavItems, ...extendedNavItems].map((item) => (
-                      <Link
-                        key={item.name}
-                        href={item.href}
-                        className="text-lg font-medium px-2 py-2 rounded-lg hover:bg-accent/10 hover:text-accent transition-all"
-                      >
-                        {item.name}
-                      </Link>
-                    ))}
+          {mounted ? (
+            <Sheet>
+              <SheetTrigger asChild>
+                <Button variant="ghost" size="icon" className="hover:bg-accent/10">
+                  <Menu className="h-6 w-6" />
+                  <span className="sr-only">Toggle Menu</span>
+                </Button>
+              </SheetTrigger>
+              <SheetContent side="left" className="w-[300px] glass-morphism border-r border-border/10">
+                <SheetHeader className="mb-8">
+                  <SheetTitle className="text-2xl font-bold tracking-tighter text-accent text-left">
+                    MENU
+                  </SheetTitle>
+                </SheetHeader>
+                <div className="flex flex-col gap-6">
+                  <div className="space-y-4">
+                    <h4 className="text-xs font-bold uppercase tracking-widest text-muted-foreground px-2">Navigation</h4>
+                    <div className="flex flex-col gap-2">
+                      {[...mainNavItems, ...extendedNavItems].map((item) => (
+                        <Link
+                          key={item.name}
+                          href={item.href}
+                          className="text-lg font-medium px-2 py-2 rounded-lg hover:bg-accent/10 hover:text-accent transition-all"
+                        >
+                          {item.name}
+                        </Link>
+                      ))}
+                    </div>
                   </div>
                 </div>
-              </div>
-            </SheetContent>
-          </Sheet>
+              </SheetContent>
+            </Sheet>
+          ) : (
+            <div className="w-10 h-10" /> // Placeholder to prevent layout shift
+          )}
 
           <Link href="/" className="font-headline text-2xl font-bold tracking-tighter text-accent">
             PRO<span className="text-foreground">FOLIO</span>
@@ -81,7 +94,7 @@ const Navbar = () => {
               Resume
             </a>
           </Button>
-          <ModeToggle />
+          {mounted ? <ModeToggle /> : <div className="w-10 h-10" />}
         </div>
       </div>
     </nav>
