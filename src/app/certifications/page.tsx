@@ -25,7 +25,7 @@ const CertificationsPage = () => {
       issuer: "Salesforce",
       date: "Oct 24, 2023",
       time: "11:45 AM",
-      pdf: "/resume/Salesforce platform developer 1.pdf",
+      pdf: "/Salesforce platform developer 1.pdf",
       color: "from-blue-500/20 to-cyan-500/20",
       description: "Demonstrates knowledge and skills in building custom declarative and programmatic applications on the Salesforce platform."
     },
@@ -34,7 +34,7 @@ const CertificationsPage = () => {
       issuer: "Salesforce",
       date: "Jun 12, 2022",
       time: "09:15 AM",
-      pdf: "/resume/Salesforce admin cert.pdf",
+      pdf: "/Salesforce admin cert.pdf",
       color: "from-indigo-500/20 to-purple-500/20",
       description: "Validation of expertise in managing Salesforce orgs, including user management, security, and standard platform features."
     },
@@ -43,7 +43,7 @@ const CertificationsPage = () => {
       issuer: "Oracle",
       date: "Dec 05, 2022",
       time: "02:30 PM",
-      pdf: "/resume/Oracle_cert.pdf",
+      pdf: "/Oracle_cert.pdf",
       color: "from-red-500/20 to-orange-500/20",
       description: "Certification in Oracle Cloud Infrastructure (OCI) fundamentals and cloud-based architecture solutions."
     },
@@ -52,7 +52,7 @@ const CertificationsPage = () => {
       issuer: "BMC Software",
       date: "Aug 19, 2021",
       time: "10:00 AM",
-      pdf: "/resume/Avijnan_bmc.pdf",
+      pdf: "/Avijnan_bmc.pdf",
       color: "from-emerald-500/20 to-teal-500/20",
       description: "Professional accreditation for technical proficiency in BMC Software's enterprise management tools."
     }
