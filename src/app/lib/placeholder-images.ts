@@ -10,7 +10,7 @@ export const PlaceHolderImages: ImagePlaceholder[] = [
   {
     "id": "profile-pic",
     "description": "Professional headshot of Avijnan Bardhan",
-    "imageUrl": "https://picsum.photos/seed/profolio-user/600/600",
+    "imageUrl": "/IMG-20250830-WA0138.jpg",
     "imageHint": "professional developer"
   },
   {
