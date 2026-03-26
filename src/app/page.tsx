@@ -2,6 +2,7 @@
 import Navbar from '@/components/layout/Navbar';
 import Hero from '@/components/sections/Hero';
 import About from '@/components/sections/About';
+import WorkExperience from '@/components/sections/WorkExperience';
 import Projects from '@/components/sections/Projects';
 import Contact from '@/components/sections/Contact';
 import Feedback from '@/components/sections/Feedback';
@@ -14,16 +15,7 @@ export default function Home() {
       <Navbar />
       <Hero />
       <About />
-      
-      <section id="work-experience" className="py-24 px-6 border-t border-border/5">
-        <div className="max-w-7xl mx-auto">
-          <h2 className="text-3xl md:text-5xl font-headline font-bold mb-12">Work Experience</h2>
-          <div className="glass-morphism p-8 rounded-3xl">
-            <p className="text-muted-foreground text-lg">In-depth exploration of 3 years in Salesforce and Veeva CRM development.</p>
-          </div>
-        </div>
-      </section>
-
+      <WorkExperience />
       <Projects />
       <Contact />
       <Feedback />
